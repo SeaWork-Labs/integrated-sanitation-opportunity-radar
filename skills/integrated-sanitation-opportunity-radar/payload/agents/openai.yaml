@@ -1,0 +1,20 @@
+version: "3.1.1"
+display_name: "保标·环卫一体化商机雷达"
+display_name_en: "Integrated Sanitation Opportunity Radar"
+short_description: "发现环卫一体化运营与综合环境卫生服务采购线索"
+description: "检索环卫一体化、城乡环卫运营、道路清扫保洁、垃圾收运、公厕运维等采购意向和公告。默认全国近30天只查接口第1页、每页10条；快速列表后按需深度核验，分析默认近6个月且最多5页有限样本。"
+default_prompt: "使用 $integrated-sanitation-opportunity-radar 检索环卫一体化采购线索，默认全国近30天查看接口第1页、每页10条，按采购文件区分服务、设备和工程范围。"
+examples_zh:
+  - "查全国近30天环卫一体化和城乡环卫运营采购，先看第1页。"
+  - "查江苏综合环卫服务项目，区分保洁、收运、设备和工程范围。"
+  - "分析近6个月环卫一体化采购趋势，说明样本页数和服务边界。"
+examples_en:
+  - "Find nationwide integrated sanitation procurements from the past 30 days, starting with page one."
+  - "Search for integrated sanitation services in Jiangsu and separate cleaning, collection, equipment, and construction scopes."
+  - "Analyze six months of integrated sanitation procurement and disclose sample coverage and scope limits."
+interface:
+  display_name: "保标·环卫一体化商机雷达"
+  short_description: "发现环卫一体化运营与综合环境卫生服务采购线索"
+  icon_small: ./assets/icon.png
+  icon_large: ./assets/icon.svg
+  default_prompt: "使用 $integrated-sanitation-opportunity-radar 检索环卫一体化采购线索。"
